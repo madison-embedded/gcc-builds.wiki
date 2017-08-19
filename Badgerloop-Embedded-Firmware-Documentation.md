@@ -13,4 +13,6 @@ Toolchain:
 * Ubuntu Gnome 16.04 LTS
 * Vim (:
 
+Makefile flexibility allows for `make install` re-flashing. All compiler arguments and linker script entries are intentional, no aspect of the build process is abstracted away.
+
 ### _Non-blocking I/O_
