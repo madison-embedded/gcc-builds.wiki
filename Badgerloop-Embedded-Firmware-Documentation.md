@@ -16,6 +16,8 @@ Makefile flexibility allows for `make install` re-flashing. All compiler argumen
 
 ### _Non-blocking I/O_
 
+Requires an awareness of when it is necessary to disable IRQs from executing at the ARM Core register level.
+
 * Ethernet
 * I2C
 * UART
@@ -23,17 +25,25 @@ Makefile flexibility allows for `make install` re-flashing. All compiler argumen
 
 ### Single Thread Super-loop
 
-Avoids overhead of context switches and kernel-level time slice management. This requires manual time slice analysis for blocking calls but in the end allows for the greatest amount of control. Timing events with a 1ms global SysTick-interrupt based timer variable allows the system architect to parameterize event intervals and tune the system from slow to fast
+Avoids overhead of context switches and kernel-level time slice management. This requires manual time slice analysis for blocking calls but in the end allows for the greatest amount of control. Timing events with a 1ms global SysTick-interrupt based timer variable allows the system architect to parameterize event intervals and tune the system from slow, high-interval values to fast, small interval-values.
 
-* 1ms SysTick timer interrupt
 * Clock-cycle performance tested DAQ and communication
   TODO: screenshot
 
 ### _Runtime Debugging_
 
+* `printf` re-targeting to both UART and Ethernet interfaces
 * Command-line Interface
   TODO: screenshot
 
+### _GPIO Aliasing for Rapid I/O Verification_
+
+TODO: show table
+
 ### _Custom State Machine Architecture_
 
-Emphasis on code readability by setting up state entrance, exit and 
+Emphasis on code readability by setting up state entrance, exit and interval-based main body functions.
+
+TODO: example
+
+# State Machine Implementation
