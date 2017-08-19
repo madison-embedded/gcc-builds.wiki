@@ -6,6 +6,11 @@
 
 ### _From-scratch Firmware_ 
 
-* [arm-none-eabi-gcc](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads) & [make](https://www.gnu.org/software/make/)
+Toolchain:
+
+* [arm-none-eabi-gcc](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads)
+* [make](https://www.gnu.org/software/make/)
+* Ubuntu Gnome 16.04 LTS
+* Vim (:
 
 ### _Non-blocking I/O_
