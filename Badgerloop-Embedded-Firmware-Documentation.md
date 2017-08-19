@@ -14,4 +14,5 @@ Toolchain:
 
 Makefile flexibility allows for `make install` re-flashing. All compiler arguments and linker script entries are intentional, no aspect of the build process is abstracted away.
 
+![Badgerloop Logo](http://imgur.com/a/Ppd9w)
 ### _Non-blocking I/O_
