@@ -1,1 +1,1 @@
-![Badgerloop Logo](http://imgur.com/a/Ppd9w)
+![Badgerloop Logo](http://i.imgur.com/SRFAB1P.png)
